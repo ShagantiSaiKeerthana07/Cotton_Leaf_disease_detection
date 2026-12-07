@@ -39,7 +39,7 @@ A CNN-based image classification model is developed to classify cotton leaf imag
 - Display disease predictions and confidence scores.
 
 ## Author
-Sai Keerthana
+Shaganti Sai Keerthana
 
 ## License
 To be added.
